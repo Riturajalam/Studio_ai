@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StudioAI - Garment Photo Studio</title>
+    <meta
+      name="description"
+      content="Validate demand for AI-generated studio-quality ecommerce garment photos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="StudioAI home">
+        <span>STUDIO</span><strong>AI</strong>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#proof">Examples</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="button button-accent scroll-cta" data-target="#trial">
+        Upload sample
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Turn ordinary garment photos into studio-quality ecommerce images</h1>
+          <p>
+            Upload seller photos and get clean, consistent catalogue images that
+            preserve the exact garment color, material, shape, and details.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-accent scroll-cta" data-target="#trial">
+              <span aria-hidden="true">&uarr;</span>
+              Upload sample
+            </button>
+            <button class="button button-outline scroll-cta" data-target="#trial">
+              Get free trial
+            </button>
+          </div>
+          <ul class="trust-list" aria-label="Offer details">
+            <li>No credit card</li>
+            <li>Free 3-image trial</li>
+            <li>Results in minutes</li>
+          </ul>
+        </div>
+
+        <div class="hero-proof" id="proof" aria-label="Before and after proof">
+          <div class="proof-frame">
+            <img
+              src="./assets/garment-proof.png"
+              alt="Before and after comparison of the same blue floral shirt transformed into a studio ecommerce photo"
+            />
+            <span class="split-line" aria-hidden="true"></span>
+            <span class="proof-label proof-label-before">Before</span>
+            <span class="proof-label proof-label-after">After</span>
+            <span class="proof-handle" aria-hidden="true">&lsaquo; &rsaquo;</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="difference" aria-labelledby="difference-title">
+        <div class="section-head section-head-dark">
+          <h2 id="difference-title">See the difference</h2>
+          <p>The product stays the same. The ecommerce presentation gets sharper.</p>
+        </div>
+        <div class="proof-grid">
+          <article class="mini-proof">
+            <img src="./assets/garment-proof.png" alt="Same garment studio proof" />
+            <span>Studio background</span>
+          </article>
+          <article class="mini-proof mini-proof-crop">
+            <img src="./assets/garment-proof.png" alt="Same garment lighting proof" />
+            <span>Lighting corrected</span>
+          </article>
+          <article class="mini-proof mini-proof-crop-right">
+            <img src="./assets/garment-proof.png" alt="Same garment catalogue proof" />
+            <span>Catalogue ready</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="benefits" id="how" aria-label="Value propositions">
+        <article>
+          <div class="benefit-icon">&#8377;</div>
+          <h3>Save money</h3>
+          <p>
+            Stop arranging expensive shoots for every product drop. Test studio
+            images at a fraction of the cost.
+          </p>
+        </article>
+        <article>
+          <div class="benefit-icon">&#8599;</div>
+          <h3>Increase sales</h3>
+          <p>
+            Cleaner product images build buyer trust and help catalogue pages
+            look consistent across every listing.
+          </p>
+        </article>
+        <article>
+          <div class="benefit-icon">60</div>
+          <h3>Save time</h3>
+          <p>
+            Send raw photos, choose a style, and preview catalogue-ready images
+            without booking a studio.
+          </p>
+        </article>
+      </section>
+
+      <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-head">
+          <h2 id="pricing-title">Simple, transparent pricing</h2>
+          <p>Choose the plan that fits your catalogue size.</p>
+        </div>
+        <div class="pricing-grid" role="radiogroup" aria-label="Plan selection">
+          <button class="price-card is-selected" type="button" data-plan="Starter">
+            <span class="plan-name">Starter</span>
+            <span class="plan-note">For new sellers</span>
+            <strong>&#8377;299</strong>
+            <span class="plan-meta">for 10 images</span>
+            <span class="plan-check">AI background removal</span>
+            <span class="plan-check">Lighting correction</span>
+            <span class="plan-check">High-resolution downloads</span>
+          </button>
+          <button class="price-card price-card-featured" type="button" data-plan="Catalogue">
+            <span class="feature-strip">Most popular</span>
+            <span class="plan-name">Catalogue</span>
+            <span class="plan-note">For growing stores</span>
+            <strong>&#8377;999</strong>
+            <span class="plan-meta">for 50 images</span>
+            <span class="plan-check">Studio backgrounds</span>
+            <span class="plan-check">Consistent product framing</span>
+            <span class="plan-check">Bulk download support</span>
+          </button>
+          <button class="price-card" type="button" data-plan="Bulk">
+            <span class="plan-name">Bulk</span>
+            <span class="plan-note">For large catalogues</span>
+            <strong>&#8377;2,999</strong>
+            <span class="plan-meta">monthly plan</span>
+            <span class="plan-check">Priority processing</span>
+            <span class="plan-check">Custom image styles</span>
+            <span class="plan-check">Bulk pricing support</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="trial-band">
+        <div>
+          <h2>Try it free. See the difference.</h2>
+          <p>Send 3 garment photos and choose your preferred paid plan after the sample.</p>
+        </div>
+        <button class="button button-accent scroll-cta" data-target="#trial">
+          Upload sample
+        </button>
+      </section>
+
+      <section class="lead-section" id="trial" aria-labelledby="trial-title">
+        <div class="lead-copy">
+          <h2 id="trial-title">Join the waitlist. Be the first to know.</h2>
+          <p>
+            Get early access, a free sample edit, and bulk pricing updates for
+            online garment sellers.
+          </p>
+        </div>
+        <form class="lead-form" id="leadForm">
+          <div class="field-grid">
+            <label>
+              <span>Full name</span>
+              <input name="name" type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Mobile number</span>
+              <input name="mobile" type="tel" placeholder="+91 98765 43210" required />
+            </label>
+            <label>
+              <span>Email address</span>
+              <input name="email" type="email" placeholder="you@store.com" required />
+            </label>
+            <label>
+              <span>Business type</span>
+              <select name="business" required>
+                <option value="">Select seller type</option>
+                <option>Instagram boutique</option>
+                <option>Shopify / D2C brand</option>
+                <option>Amazon / Flipkart / Meesho seller</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="choice-group">
+            <legend>What do you want to test?</legend>
+            <button type="button" class="choice is-selected">Studio background</button>
+            <button type="button" class="choice">AI model photo</button>
+            <button type="button" class="choice">Full catalogue pack</button>
+          </fieldset>
+
+          <label class="checkbox-row">
+            <input type="checkbox" required />
+            <span>I sell garments online and want a free 3-image trial.</span>
+          </label>
+
+          <button class="button button-accent button-wide" type="submit">
+            Join waitlist
+          </button>
+          <p class="form-note" id="formNote">We respect your privacy. No spam.</p>
+        </form>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details>
+          <summary>How does StudioAI work?</summary>
+          <p>You upload garment photos, choose a style, and receive cleaner ecommerce-ready images for validation.</p>
+        </details>
+        <details>
+          <summary>Will my product color or material change?</summary>
+          <p>No. The demo is designed around preserving color, material, pattern, shape, and product details.</p>
+        </details>
+        <details>
+          <summary>How long does it take to get images?</summary>
+          <p>The fake-door offer promises a free sample workflow; the production goal is minute-level turnaround.</p>
+        </details>
+        <details>
+          <summary>Can I ask for bulk pricing?</summary>
+          <p>Yes. Bulk interest is one of the strongest validation signals this page is built to measure.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <a class="brand" href="#" aria-label="StudioAI home">
+          <span>STUDIO</span><strong>AI</strong>
+        </a>
+        <p>AI-powered product photography for online garment sellers in India.</p>
+      </div>
+      <form class="footer-form" aria-label="Footer email signup">
+        <label>
+          <span>Stay updated</span>
+          <input type="email" placeholder="Enter your email" />
+        </label>
+        <button type="submit" aria-label="Submit email">&#10148;</button>
+      </form>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
